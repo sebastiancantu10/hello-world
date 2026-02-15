@@ -8,3 +8,7 @@
 TEST_CASE( "it returns Hello World" ) {
     REQUIRE( hello() == "Hello World!" );
 }
+
+TEST_CASE( "I wrote another function that does cool stuff." ) {
+    REQUIRE( myFunction() == "Hello World!" );
+}
